@@ -1,6 +1,7 @@
 ## Marc Fernández Cortina
 
-**Data Science student · Universitat Politècnica de València (UPV)**
+**Data Science student · Universitat Politècnica de València (UPV)**  
+💼 [LinkedIn](https://www.linkedin.com/in/mfercor/)
 
 I build end-to-end data projects: collecting and cleaning data, training and evaluating models,
 and shipping them as tools people can use. My recent work covers **LLM training-data quality**,
