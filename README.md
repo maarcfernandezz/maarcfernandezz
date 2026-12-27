@@ -15,7 +15,6 @@ to modelling, evaluation and small apps people can use.
 | [**DATA-DIET**](https://github.com/maarcfernandezz/data-diet-llm) | Measures LLM training-data quality with cheap text features; RF classifier (macro-F1 0.79) + Streamlit scorer | Python · scikit-learn · Transformers · Streamlit |
 | [**Multimodal sexism detection**](https://github.com/maarcfernandezz/multimodal-sexism-detection) | EXIST 2026 shared task: TF-IDF, XLM-RoBERTa + CLIP, Qwen2-VL zero-shot, and fusion with EEG / eye-tracking signals | PyTorch · Transformers · CLIP |
 | [**Spain energy self-sufficiency**](https://github.com/maarcfernandezz/spain-energy-self-sufficiency) | Generation / demand index for every Spanish region, with maps and a Shiny app | R · tidyverse · sf · Shiny |
-| [**Second-hand price comparator**](https://github.com/maarcfernandezz/second-hand-price-comparator) | Scrapes four marketplaces, removes outliers and tests price differences with ANOVA; desktop GUI | Python · Selenium · SciPy |
 
 ## Tools
 
