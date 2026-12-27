@@ -1,24 +1,39 @@
-# Hi, I'm Marc 👋
+## Marc Fernández Cortina
 
-Data Science student at the **Universitat Politècnica de València (UPV)**.
-I work on machine learning, NLP and multimodal models, and data analysis, from scraping and cleaning data
-to modelling, evaluation and small apps people can use.
+**Data Science student · Universitat Politècnica de València (UPV)**
 
-- 🔭 Currently: 4th year: optimization, distributed ML and advanced ML
-- 🌱 Interested in: LLM training data, multimodal learning, applied ML
-- 📫 Contact: <!-- LinkedIn URL / email -->
+I build end-to-end data projects: collecting and cleaning data, training and evaluating models,
+and shipping them as tools people can use. My recent work covers **LLM training-data quality**,
+**multimodal learning** (text + image + physiological signals) and **data analysis in Python and R**.
 
-## Featured projects
+> 🎓 4th year · currently studying optimization, distributed machine learning and advanced ML
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**DATA-DIET**](https://github.com/maarcfernandezz/data-diet-llm) | Measures LLM training-data quality with cheap text features; RF classifier (macro-F1 0.79) + Streamlit scorer | Python · scikit-learn · Transformers · Streamlit |
-| [**Multimodal sexism detection**](https://github.com/maarcfernandezz/multimodal-sexism-detection) | EXIST 2026 shared task: TF-IDF, XLM-RoBERTa + CLIP, Qwen2-VL zero-shot, and fusion with EEG / eye-tracking signals | PyTorch · Transformers · CLIP |
-| [**Spain energy self-sufficiency**](https://github.com/maarcfernandezz/spain-energy-self-sufficiency) | Generation / demand index for every Spanish region, with maps and a Shiny app | R · tidyverse · sf · Shiny |
+---
 
-## Tools
+### 🚀 Featured projects
 
-**Languages:** Python · R · SQL · MATLAB
-**ML / DL:** scikit-learn · PyTorch · Hugging Face Transformers · PEFT
-**Data:** pandas · tidyverse · ggplot2 · matplotlib · Tableau
-**Other:** Streamlit · Shiny · Docker · Git
+#### [DATA-DIET — quality vs. quantity in LLM training data](https://github.com/maarcfernandezz/data-diet-llm)
+Compares web, filtered-web and synthetic corpora using six cheap text features and a perplexity signal.
+Includes a classifier that identifies a document's source, a data-efficiency metric and a Streamlit app that scores any corpus.
+`Python` `scikit-learn` `Hugging Face` `PyTorch` `Streamlit`
+
+#### [Multimodal sexism detection in memes — EXIST 2026](https://github.com/maarcfernandezz/multimodal-sexism-detection)
+Shared-task submission comparing four approaches: TF-IDF baseline, XLM-RoBERTa + CLIP fusion,
+Qwen2-VL zero-shot, and fusion with EEG, eye-tracking and heart-rate signals.
+`PyTorch` `Transformers` `CLIP` `Qwen2-VL` `scikit-learn`
+
+#### [Energy self-sufficiency of Spanish regions](https://github.com/maarcfernandezz/spain-energy-self-sufficiency)
+Monthly generation/demand index for every autonomous community from Red Eléctrica data,
+with choropleth maps, a breakdown by renewable source and an interactive Shiny app.
+`R` `tidyverse` `ggplot2` `sf` `Shiny`
+
+---
+
+### 🛠️ Toolbox
+
+| | |
+|---|---|
+| **Languages** | Python · R · SQL · MATLAB |
+| **Machine learning** | scikit-learn · PyTorch · Hugging Face Transformers · PEFT |
+| **Data & visualization** | pandas · NumPy · tidyverse · ggplot2 · matplotlib · Tableau |
+| **Apps & tooling** | Streamlit · Shiny · Docker · Git · Jupyter |
